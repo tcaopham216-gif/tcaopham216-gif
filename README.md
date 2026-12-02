@@ -3,7 +3,7 @@
 Final-year **Artificial Intelligence & Data Science** student at FPT University, Hanoi (graduating 2027).
 I build AI products that people actually use: LLM agents, NLP and computer vision.
 
-- 🛠️ **Tech Lead of EstateSmart**: an AI assistant that helps small business owners in Hanoi choose retail locations, built in the Vingroup × VinUniversity *"20,000 Practical AI Talents"* program
+- 🛠️ **Tech Lead of EstateSmart**: an AI assistant that helps small business owners in Hanoi choose retail locations, built in the **Vingroup Applied AI Talent Program** at VinUniversity
 - 💼 Previously **AI Intern at FPT Software** and Technical Support Intern at HTC
 - 🎯 Looking for **AI / Machine Learning internships** (AI agents, NLP, applied data science)
 - 🌏 Vietnamese (native) · English (IELTS 6.5) · Japanese (JLPT N4)
